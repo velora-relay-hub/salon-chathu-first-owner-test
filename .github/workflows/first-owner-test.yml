@@ -10,9 +10,7 @@ jobs:
   first-owner:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    defaults:
-      run:
-        working-directory: first-owner-test
+    
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
