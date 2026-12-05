@@ -50,5 +50,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: first-owner-test-logs
-          path: first-owner-test/logs/
+          path: logs/
           if-no-files-found: warn
